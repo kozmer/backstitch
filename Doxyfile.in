@@ -1,0 +1,40 @@
+PROJECT_NAME           = "backstitch"
+PROJECT_BRIEF          = "linux/amd64 call-stack spoofing poc"
+
+OUTPUT_DIRECTORY       = "@PROJECT_BINARY_DIR@/docs"
+INPUT                  = "@PROJECT_SOURCE_DIR@/src" \
+                         "@PROJECT_SOURCE_DIR@/docs/api.dox"
+EXCLUDE                = "@PROJECT_SOURCE_DIR@/src/remote/remote_internal.h" \
+                         "@PROJECT_SOURCE_DIR@/src/unwind/eh_frame_internal.h"
+FILE_PATTERNS          = *.h *.dox
+RECURSIVE              = YES
+STRIP_FROM_PATH        = "@PROJECT_SOURCE_DIR@"
+
+OPTIMIZE_OUTPUT_FOR_C  = YES
+TYPEDEF_HIDES_STRUCT   = YES
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = NO
+HIDE_UNDOC_MEMBERS     = NO
+
+MARKDOWN_SUPPORT       = YES
+JAVADOC_AUTOBRIEF      = NO
+REPEAT_BRIEF           = NO
+AUTOLINK_SUPPORT       = YES
+SOURCE_BROWSER         = NO
+INLINE_SOURCES         = NO
+VERBATIM_HEADERS       = NO
+SHOW_USED_FILES        = NO
+
+QUIET                  = YES
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = NO
+WARN_IF_DOC_ERROR      = YES
+WARN_IF_INCOMPLETE_DOC = NO
+WARN_NO_PARAMDOC       = NO
+WARN_AS_ERROR          = YES
+
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO
+
+EXCLUDE_SYMBOLS        = user_regs_struct

@@ -1,0 +1,12 @@
+/build*/
+/cmake-build*/
+/dist/
+/test/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/Testing/
+
+*.data
+perf.data*

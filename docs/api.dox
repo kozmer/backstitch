@@ -1,0 +1,33 @@
+/**
+ * @mainpage backstitch api reference
+ *
+ * backstitch is a linux/amd64 proof of concept for genuine-tail desync and
+ * fabricated-frame stack spoofing. this reference covers the payload abi,
+ * unwind resolvers, local and remote runners, and the independent verifier.
+ * see the repository readme for build and usage instructions.
+ */
+
+/**
+ * @defgroup backstitch_core core mechanism and local runner
+ * @brief   payload abi, synthetic stack planning, and local execution
+ */
+
+/**
+ * @defgroup backstitch_unwind unwind metadata resolvers
+ * @brief   sframe and gnu eh-frame site resolution
+ */
+
+/**
+ * @defgroup backstitch_process process mapping model
+ * @brief   `/proc/<pid>/maps` snapshots and mapping predicates
+ */
+
+/**
+ * @defgroup backstitch_remote remote transport
+ * @brief   target discovery, injection, execution, and restoration
+ */
+
+/**
+ * @defgroup backstitch_verifier stack verifier
+ * @brief   independent walkers, trace classification, and semantic checks
+ */
