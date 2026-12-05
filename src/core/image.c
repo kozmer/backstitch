@@ -26,7 +26,7 @@ int flat_image_source_open(flat_image_source_t *source, const char *path,
     source->descriptor = -1;
     source->size = 0;
 
-    descriptor = open(path, O_RDONLY | O_CLOEXEC);
+    descriptor = open(path, O_RDONLY | O_CLOEXEC | O_NONBLOCK);
     if (descriptor < 0)
         return 0;
     if (fstat(descriptor, &status) != 0)
